@@ -1,0 +1,23 @@
+# Source files (not needed in published package)
+src/
+tests/
+*.ts
+tsconfig.json
+.eslintrc*
+.vitest*
+
+# Config files
+.gitignore
+.git/
+.github/
+
+# Documentation (keep only README)
+SKILL.md
+docs/
+
+# Development
+node_modules/
+dist/
+coverage/
+*.log
+.env*
