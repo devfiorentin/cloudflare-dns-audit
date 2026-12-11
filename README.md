@@ -5,6 +5,7 @@
 [![npm version](https://img.shields.io/npm/v/cloudflare-dns-audit.svg)](https://www.npmjs.com/package/cloudflare-dns-audit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org)
+[![GitHub](https://img.shields.io/github/stars/devfiorentin/cloudflare-dns-audit?style=social)](https://github.com/devfiorentin/cloudflare-dns-audit)
 
 ---
 
@@ -236,7 +237,7 @@ Registro,Tipo,Valor Cloudflare,Proxy,TTL,Classificação,Severidade,Resolve Púb
 
 ```bash
 # Clone
-git clone https://github.com/seu-usuario/cloudflare-dns-audit
+git clone https://github.com/devfiorentin/cloudflare-dns-audit
 cd cloudflare-dns-audit
 
 # Instala dependências
@@ -284,7 +285,7 @@ npm publish --tag beta --access public
 
 ## 📄 Licença
 
-MIT © [Seu Nome](https://github.com/seu-usuario)
+MIT © [@devfiorentin](https://github.com/devfiorentin)
 
 ---
 
